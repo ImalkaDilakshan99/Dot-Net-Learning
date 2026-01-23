@@ -1,4 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
+using dotNetPractice;
 using System;
 
 namespace HelloWorld
@@ -7,15 +8,12 @@ namespace HelloWorld
     {
         static void Main(string[] args)
         {
+            Student student1 = new Student();
+            Student student2 = new Student("Imalka", 20, "ICT");
 
-            Console.WriteLine(Mul(10, 20));
-            Console.WriteLine(division(100,10));
+            Console.WriteLine(student1.getDetails());
 
-            int Mul(int firstNumber, int secondNumber) => firstNumber + secondNumber;
-
-            double division(double firstNumber, double secondNumber) => firstNumber /secondNumber;
+            Console.WriteLine(student2.getDetails());
         }
-
-        
     }
 }
