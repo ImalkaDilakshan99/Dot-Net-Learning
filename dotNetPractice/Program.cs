@@ -14,6 +14,17 @@ namespace HelloWorld
             Console.WriteLine(student1.getDetails());
 
             Console.WriteLine(student2.getDetails());
+
+            student1.Name = "Sarah";
+            student1.Grade = 10;
+
+            Console.WriteLine(student1.getDetails());
+
+            student1.Name = "";
+            student1.Grade = -1;
+
+            Console.WriteLine(student1.getDetails());
+
         }
     }
 }
