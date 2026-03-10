@@ -2,29 +2,26 @@
 using dotNetPractice;
 using System;
 
-namespace HelloWorld
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            Student student1 = new Student();
-            Student student2 = new Student("Imalka", 20, "ICT");
+Console.WriteLine("----------------------------------------------");
+Console.WriteLine("----------------Inheritance-------------------");
 
-            Console.WriteLine(student1.getDetails());
 
-            Console.WriteLine(student2.getDetails());
+var cal = new Calculator(50, 20);
 
-            student1.Name = "Sarah";
-            student1.Grade = 10;
+Console.WriteLine($"Addition Result is : {cal.Add()}");
+Console.WriteLine($"Subtraction Result is : {cal.Subtract()}");
 
-            Console.WriteLine(student1.getDetails());
+var calPro = new CalculatorPro(10,20);
 
-            student1.Name = "";
-            student1.Grade = -1;
+Console.WriteLine($"Power result is : {calPro.Power2()}");
+Console.WriteLine($"Power result is : {calPro.PowerX()}");
 
-            Console.WriteLine(student1.getDetails());
+Console.WriteLine($"Addition result is : {calPro.Add()}");
 
-        }
-    }
-}
+Console.WriteLine("----------------------------------------------");
+var Penguin = new Penguin();
+Penguin.Eat();
+Penguin.LayEgg();
+Penguin.Swim();
+
+
