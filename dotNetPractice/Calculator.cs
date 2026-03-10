@@ -18,5 +18,11 @@ namespace dotNetPractice
 
         public int Add() => firstNumber + secondNumber;
         public int Subtract () => firstNumber - secondNumber;
+
+        public virtual String DoAllOperations()
+        {
+            return $"Addition is: {Add()}\n" +
+                $"Substraction is {Subtract()}\n";
+        }
     }
 }

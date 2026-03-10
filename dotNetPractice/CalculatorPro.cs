@@ -25,5 +25,15 @@ namespace dotNetPractice
         {
             return Math.Pow(firstNumber, secondNumber);
         }
+
+        public override String DoAllOperations()
+        {
+            return
+            //$"Addition is: {Add()}\n" +
+            //$"Substraction is {Subtract()}\n" +
+            $"{base.DoAllOperations()}" +
+                $"\n Power2 is {Power2()}\n" +
+                $"PowerX is {PowerX()}";
+        }
     }
 }
